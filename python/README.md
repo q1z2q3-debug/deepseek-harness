@@ -10,6 +10,7 @@ Python packages for driving DeepSeek Harness as a subprocess. The client SDK com
 |---|---|---|
 | [sdk](sdk/README.md) | `deepseek-harness-sdk` / `deepseek_harness` | High-level turns API and lower-level JSON-RPC client |
 | [sdk-runtime](sdk-runtime/README.md) | `deepseek-harness-runtime-bin` / `deepseek_harness_runtime` | Bundled runtime binaries and default agent configuration |
+| [vendored/btcu-harness](vendored/btcu-harness/README.md) | `btcu-harness` / `btcu_harness` (vendored v1.2.1, MIT) | Balanced Ternary Cognitive Unit harness — the reference Python implementation (19683-state ternary space + dual-system S1/S2) behind the `btcu` agent preset's tools; see [INTEGRATION.md](vendored/btcu-harness/INTEGRATION.md) |
 
 ## Behavior
 
